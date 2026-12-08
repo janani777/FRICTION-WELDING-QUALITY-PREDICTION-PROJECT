@@ -9,7 +9,7 @@
     <a href="mailto:jananik68644@gmail.com">
       <img src="https://img.shields.io/badge/Email-jananik68644%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
     </a>
-    <a href="https://www.linkedin.com/in/<your-linkedin-handle>">
+    <a href="https://www.linkedin.com/in/jananavardhini-k-022538330/">
       <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
     </a>
   </p>
